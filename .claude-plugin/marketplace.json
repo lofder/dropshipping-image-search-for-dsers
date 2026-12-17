@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-image-search-for-dsers",
+  "description": "Reverse image search for dropshipping suppliers: give Claude a product picture link from a competitor's store, a marketplace, or an ad, or an AliExpress listing, and DSers finds the same item on AliExpress, 1688, and Alibaba, sorts out look-alikes, and compares cost and shipping to your market.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-image-search-for-dsers",
+      "description": "Reverse image search for dropshipping suppliers: give Claude a product picture link from a competitor's store, a marketplace, or an ad, or an AliExpress listing, and DSers finds the same item on AliExpress, 1688, and Alibaba, sorts out look-alikes, and compares cost and shipping to your market.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-image-search-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-image-search-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "dropshipping-image-search",
+        "image-search",
+        "reverse-image-search",
+        "search-by-image",
+        "aliexpress-image-search",
+        "find-supplier-by-image",
+        "product-image-search",
+        "supplier-finder",
+        "find-suppliers",
+        "competitor-products",
+        "supplier-image-search",
+        "landed-cost",
+        "shipping-cost",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
